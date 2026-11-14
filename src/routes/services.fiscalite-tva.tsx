@@ -59,6 +59,13 @@ export const Route = createFileRoute("/services/fiscalite-tva")({
           <Link to="/actualites/cfe-montpellier" className="font-bold underline underline-offset-4">
             CFE à Montpellier et Juvignac
           </Link>
+          , et pour la clôture, notre page{" "}
+          <Link
+            to="/actualites/optimisation-fiscale-fin-annee"
+            className="font-bold underline underline-offset-4"
+          >
+            optimisation fiscale de fin d'année
+          </Link>
           .
         </p>
       }

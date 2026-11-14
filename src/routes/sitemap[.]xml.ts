@@ -47,7 +47,8 @@ const LASTMOD: Record<string, string> = {
   "/actualites/declaration-revenus-2026": "2026-11-01",
   "/actualites/micro-entreprise-seuils-tva-2026": "2026-11-01",
   "/actualites/cfe-montpellier": "2026-10-31",
-  "/actualites/salaire-ou-dividendes-sasu": "2026-11-07",
+  "/actualites/salaire-ou-dividendes-sasu": "2026-11-14",
+  "/actualites/optimisation-fiscale-fin-annee": "2026-11-14",
   "/services/fiscalite-tva": "2026-11-01",
   "/creation-entreprise/juvignac": "2026-10-31",
   "/actualites": "2026-10-31",
@@ -114,6 +115,11 @@ const entries = [
     changefreq: "monthly" as const,
   },
   { path: "/actualites/cfe-montpellier", priority: "0.9", changefreq: "monthly" as const },
+  {
+    path: "/actualites/optimisation-fiscale-fin-annee",
+    priority: "0.9",
+    changefreq: "monthly" as const,
+  },
 ];
 
 export const Route = createFileRoute("/sitemap.xml")({

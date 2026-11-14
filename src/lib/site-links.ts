@@ -166,6 +166,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Salaire ou dividendes en SASU",
     desc: "PFU à 31,4 %, cotisations et exemple chiffré.",
   },
+  "/actualites/optimisation-fiscale-fin-annee": {
+    to: "/actualites/optimisation-fiscale-fin-annee",
+    label: "Optimisation fiscale de fin d'année",
+    desc: "Leviers licites à actionner avant le 31 décembre.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -232,6 +237,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/optimisation-fiscale-fin-annee",
     "/actualites/salaire-ou-dividendes-sasu",
     "/actualites/cfe-montpellier",
     "/actualites/micro-entreprise-seuils-tva-2026",

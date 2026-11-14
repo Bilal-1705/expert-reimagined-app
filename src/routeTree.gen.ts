@@ -32,6 +32,7 @@ import { Route as ActualitesDeclarationRevenus2026RouteImport } from './routes/a
 import { Route as ActualitesFacturationElectroniqueRouteImport } from './routes/actualites.facturation-electronique'
 import { Route as ActualitesLoiFinances2026RouteImport } from './routes/actualites.loi-finances-2026'
 import { Route as ActualitesMicroEntrepriseSeuilsTva2026RouteImport } from './routes/actualites.micro-entreprise-seuils-tva-2026'
+import { Route as ActualitesOptimisationFiscaleFinAnneeRouteImport } from './routes/actualites.optimisation-fiscale-fin-annee'
 import { Route as ActualitesSalaireOuDividendesSasuRouteImport } from './routes/actualites.salaire-ou-dividendes-sasu'
 import { Route as ComparatifCabinetVsEnLigneRouteImport } from './routes/comparatif.cabinet-vs-en-ligne'
 import { Route as ComparatifDougsVsErkilicRouteImport } from './routes/comparatif.dougs-vs-erkilic'
@@ -181,6 +182,12 @@ const ActualitesMicroEntrepriseSeuilsTva2026Route =
   ActualitesMicroEntrepriseSeuilsTva2026RouteImport.update({
     id: '/actualites/micro-entreprise-seuils-tva-2026',
     path: '/actualites/micro-entreprise-seuils-tva-2026',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ActualitesOptimisationFiscaleFinAnneeRoute =
+  ActualitesOptimisationFiscaleFinAnneeRouteImport.update({
+    id: '/actualites/optimisation-fiscale-fin-annee',
+    path: '/actualites/optimisation-fiscale-fin-annee',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ActualitesSalaireOuDividendesSasuRoute =
@@ -354,6 +361,7 @@ export interface FileRoutesByFullPath {
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
+  '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
@@ -405,6 +413,7 @@ export interface FileRoutesByTo {
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
+  '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
@@ -458,6 +467,7 @@ export interface FileRoutesById {
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
+  '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
@@ -512,6 +522,7 @@ export interface FileRouteTypes {
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
+    | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
@@ -563,6 +574,7 @@ export interface FileRouteTypes {
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
+    | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
@@ -615,6 +627,7 @@ export interface FileRouteTypes {
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
+    | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
@@ -668,6 +681,7 @@ export interface RootRouteChildren {
   ActualitesFacturationElectroniqueRoute: typeof ActualitesFacturationElectroniqueRoute
   ActualitesLoiFinances2026Route: typeof ActualitesLoiFinances2026Route
   ActualitesMicroEntrepriseSeuilsTva2026Route: typeof ActualitesMicroEntrepriseSeuilsTva2026Route
+  ActualitesOptimisationFiscaleFinAnneeRoute: typeof ActualitesOptimisationFiscaleFinAnneeRoute
   ActualitesSalaireOuDividendesSasuRoute: typeof ActualitesSalaireOuDividendesSasuRoute
   ComparatifCabinetVsEnLigneRoute: typeof ComparatifCabinetVsEnLigneRoute
   ComparatifDougsVsErkilicRoute: typeof ComparatifDougsVsErkilicRoute
@@ -854,6 +868,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/micro-entreprise-seuils-tva-2026'
       fullPath: '/actualites/micro-entreprise-seuils-tva-2026'
       preLoaderRoute: typeof ActualitesMicroEntrepriseSeuilsTva2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/optimisation-fiscale-fin-annee': {
+      id: '/actualites/optimisation-fiscale-fin-annee'
+      path: '/actualites/optimisation-fiscale-fin-annee'
+      fullPath: '/actualites/optimisation-fiscale-fin-annee'
+      preLoaderRoute: typeof ActualitesOptimisationFiscaleFinAnneeRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/actualites/salaire-ou-dividendes-sasu': {
@@ -1093,6 +1114,8 @@ const rootRouteChildren: RootRouteChildren = {
   ActualitesLoiFinances2026Route: ActualitesLoiFinances2026Route,
   ActualitesMicroEntrepriseSeuilsTva2026Route:
     ActualitesMicroEntrepriseSeuilsTva2026Route,
+  ActualitesOptimisationFiscaleFinAnneeRoute:
+    ActualitesOptimisationFiscaleFinAnneeRoute,
   ActualitesSalaireOuDividendesSasuRoute:
     ActualitesSalaireOuDividendesSasuRoute,
   ComparatifCabinetVsEnLigneRoute: ComparatifCabinetVsEnLigneRoute,

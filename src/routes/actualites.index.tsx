@@ -18,6 +18,14 @@ type Item = {
 
 const news: Item[] = [
   {
+    to: "/actualites/optimisation-fiscale-fin-annee",
+    tag: "Actualité",
+    date: "2026-11-14",
+    title: "Optimisation fiscale de fin d'année : que faire avant le 31/12",
+    excerpt:
+      "Investissements, charges à rattacher, mécénat et rémunération du dirigeant : les leviers licites à actionner avant la clôture, avec un exemple chiffré.",
+  },
+  {
     to: "/actualites/salaire-ou-dividendes-sasu",
     tag: "Actualité",
     date: "2026-11-07",
