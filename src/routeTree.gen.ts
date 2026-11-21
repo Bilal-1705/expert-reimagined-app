@@ -34,6 +34,7 @@ import { Route as ActualitesLoiFinances2026RouteImport } from './routes/actualit
 import { Route as ActualitesMicroEntrepriseSeuilsTva2026RouteImport } from './routes/actualites.micro-entreprise-seuils-tva-2026'
 import { Route as ActualitesOptimisationFiscaleFinAnneeRouteImport } from './routes/actualites.optimisation-fiscale-fin-annee'
 import { Route as ActualitesSalaireOuDividendesSasuRouteImport } from './routes/actualites.salaire-ou-dividendes-sasu'
+import { Route as ActualitesTarifExpertComptableRouteImport } from './routes/actualites.tarif-expert-comptable'
 import { Route as ComparatifCabinetVsEnLigneRouteImport } from './routes/comparatif.cabinet-vs-en-ligne'
 import { Route as ComparatifDougsVsErkilicRouteImport } from './routes/comparatif.dougs-vs-erkilic'
 import { Route as ComparatifEurlVsSasuRouteImport } from './routes/comparatif.eurl-vs-sasu'
@@ -194,6 +195,12 @@ const ActualitesSalaireOuDividendesSasuRoute =
   ActualitesSalaireOuDividendesSasuRouteImport.update({
     id: '/actualites/salaire-ou-dividendes-sasu',
     path: '/actualites/salaire-ou-dividendes-sasu',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ActualitesTarifExpertComptableRoute =
+  ActualitesTarifExpertComptableRouteImport.update({
+    id: '/actualites/tarif-expert-comptable',
+    path: '/actualites/tarif-expert-comptable',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ComparatifCabinetVsEnLigneRoute =
@@ -363,6 +370,7 @@ export interface FileRoutesByFullPath {
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
+  '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
   '/comparatif/eurl-vs-sasu': typeof ComparatifEurlVsSasuRoute
@@ -415,6 +423,7 @@ export interface FileRoutesByTo {
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
+  '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
   '/comparatif/eurl-vs-sasu': typeof ComparatifEurlVsSasuRoute
@@ -469,6 +478,7 @@ export interface FileRoutesById {
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
+  '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
   '/comparatif/dougs-vs-erkilic': typeof ComparatifDougsVsErkilicRoute
   '/comparatif/eurl-vs-sasu': typeof ComparatifEurlVsSasuRoute
@@ -524,6 +534,7 @@ export interface FileRouteTypes {
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
+    | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
     | '/comparatif/eurl-vs-sasu'
@@ -576,6 +587,7 @@ export interface FileRouteTypes {
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
+    | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
     | '/comparatif/eurl-vs-sasu'
@@ -629,6 +641,7 @@ export interface FileRouteTypes {
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
     | '/actualites/salaire-ou-dividendes-sasu'
+    | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
     | '/comparatif/dougs-vs-erkilic'
     | '/comparatif/eurl-vs-sasu'
@@ -683,6 +696,7 @@ export interface RootRouteChildren {
   ActualitesMicroEntrepriseSeuilsTva2026Route: typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   ActualitesOptimisationFiscaleFinAnneeRoute: typeof ActualitesOptimisationFiscaleFinAnneeRoute
   ActualitesSalaireOuDividendesSasuRoute: typeof ActualitesSalaireOuDividendesSasuRoute
+  ActualitesTarifExpertComptableRoute: typeof ActualitesTarifExpertComptableRoute
   ComparatifCabinetVsEnLigneRoute: typeof ComparatifCabinetVsEnLigneRoute
   ComparatifDougsVsErkilicRoute: typeof ComparatifDougsVsErkilicRoute
   ComparatifEurlVsSasuRoute: typeof ComparatifEurlVsSasuRoute
@@ -882,6 +896,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/salaire-ou-dividendes-sasu'
       fullPath: '/actualites/salaire-ou-dividendes-sasu'
       preLoaderRoute: typeof ActualitesSalaireOuDividendesSasuRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/tarif-expert-comptable': {
+      id: '/actualites/tarif-expert-comptable'
+      path: '/actualites/tarif-expert-comptable'
+      fullPath: '/actualites/tarif-expert-comptable'
+      preLoaderRoute: typeof ActualitesTarifExpertComptableRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/comparatif/cabinet-vs-en-ligne': {
@@ -1118,6 +1139,7 @@ const rootRouteChildren: RootRouteChildren = {
     ActualitesOptimisationFiscaleFinAnneeRoute,
   ActualitesSalaireOuDividendesSasuRoute:
     ActualitesSalaireOuDividendesSasuRoute,
+  ActualitesTarifExpertComptableRoute: ActualitesTarifExpertComptableRoute,
   ComparatifCabinetVsEnLigneRoute: ComparatifCabinetVsEnLigneRoute,
   ComparatifDougsVsErkilicRoute: ComparatifDougsVsErkilicRoute,
   ComparatifEurlVsSasuRoute: ComparatifEurlVsSasuRoute,

@@ -171,6 +171,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Optimisation fiscale de fin d'année",
     desc: "Leviers licites à actionner avant le 31 décembre.",
   },
+  "/actualites/tarif-expert-comptable": {
+    to: "/actualites/tarif-expert-comptable",
+    label: "Prix d'un expert-comptable en 2026",
+    desc: "Honoraires libres, fourchettes par statut, devis à comparer.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -237,6 +242,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/tarif-expert-comptable",
     "/actualites/optimisation-fiscale-fin-annee",
     "/actualites/salaire-ou-dividendes-sasu",
     "/actualites/cfe-montpellier",

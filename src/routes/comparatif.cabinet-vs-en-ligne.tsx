@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ContentPage, faqJsonLd } from "@/components/site/ContentPage";
 
 const SITE = "https://erkilic.fr";
@@ -68,7 +68,14 @@ export const Route = createFileRoute("/comparatif/cabinet-vs-en-ligne")({
           <strong>cabinet d'expertise comptable physique</strong> comme Erkilic à Juvignac, ou un{" "}
           <strong>logiciel 100% en ligne</strong> type Indy, Pennylane ou Keobiz&nbsp;? La réponse
           dépend de votre profil, mais surtout de ce que vous attendez d'un comptable : automatiser
-          des tâches, ou sécuriser votre fiscalité.
+          des tâches, ou sécuriser votre fiscalité. Pour le budget, voyez aussi notre page sur le{" "}
+          <Link
+            to="/actualites/tarif-expert-comptable"
+            className="font-bold underline underline-offset-4"
+          >
+            prix d'un expert-comptable
+          </Link>
+          .
         </p>
       }
       sections={[

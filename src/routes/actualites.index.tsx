@@ -85,6 +85,13 @@ const news: Item[] = [
 
 const analyses: Item[] = [
   {
+    to: "/actualites/tarif-expert-comptable",
+    tag: "Outils",
+    title: "Prix d'un expert-comptable en 2026 : tarifs et devis",
+    excerpt:
+      "Honoraires libres, fourchettes selon le statut, contenu du forfait et méthode pour comparer deux devis.",
+  },
+  {
     to: "/comparatif/eurl-vs-sasu",
     tag: "Création",
     title: "EURL ou SASU en 2026 : le comparatif chiffré",
