@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ContentPage, articleJsonLd, faqJsonLd } from "@/components/site/ContentPage";
 
 const SITE = "https://erkilic.fr";
@@ -94,6 +94,16 @@ export const Route = createFileRoute("/actualites/declaration-revenus-2026")({
             <li>
               Dividendes perçus en 2025 : arbitrer entre PFU à 30 % et barème progressif, chiffres à
               l'appui (31,4 % pour les dividendes perçus depuis le 1er janvier 2026).
+            </li>
+            <li>
+              Revenus de 2026 : dons, PER et emploi à domicile se règlent avant le 31 décembre (voir{" "}
+              <Link
+                to="/actualites/reduire-impots-avant-31-decembre"
+                className="font-bold underline underline-offset-4"
+              >
+                réduire ses impôts avant le 31 décembre
+              </Link>
+              ).
             </li>
           </ul>
         </>

@@ -209,6 +209,17 @@ export const Route = createFileRoute("/actualites/optimisation-fiscale-fin-annee
                 Réservez ce levier à une démarche que vous auriez faite sans l'avantage fiscal : 60
                 % de réduction ne rend pas un don gratuit.
               </p>
+              <p className="mt-4">
+                Pour vos dons personnels, vos versements sur un PER ou l'emploi à domicile, voir
+                notre guide{" "}
+                <Link
+                  to="/actualites/reduire-impots-avant-31-decembre"
+                  className="font-bold underline underline-offset-4"
+                >
+                  réduire ses impôts avant le 31 décembre
+                </Link>
+                .
+              </p>
             </>
           ),
         },

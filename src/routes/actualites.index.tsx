@@ -18,6 +18,14 @@ type Item = {
 
 const news: Item[] = [
   {
+    to: "/actualites/reduire-impots-avant-31-decembre",
+    tag: "Actualité",
+    date: "2026-11-29",
+    title: "Réduire ses impôts avant le 31 décembre : les leviers",
+    excerpt:
+      "Dons (75 % jusqu'à 2 000 €), PER, emploi à domicile et garde d'enfant : ce qu'un particulier peut encore faire avant la fin de l'année, avec exemples chiffrés.",
+  },
+  {
     to: "/actualites/optimisation-fiscale-fin-annee",
     tag: "Actualité",
     date: "2026-11-14",

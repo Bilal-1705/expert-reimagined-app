@@ -33,6 +33,7 @@ import { Route as ActualitesFacturationElectroniqueRouteImport } from './routes/
 import { Route as ActualitesLoiFinances2026RouteImport } from './routes/actualites.loi-finances-2026'
 import { Route as ActualitesMicroEntrepriseSeuilsTva2026RouteImport } from './routes/actualites.micro-entreprise-seuils-tva-2026'
 import { Route as ActualitesOptimisationFiscaleFinAnneeRouteImport } from './routes/actualites.optimisation-fiscale-fin-annee'
+import { Route as ActualitesReduireImpotsAvant31DecembreRouteImport } from './routes/actualites.reduire-impots-avant-31-decembre'
 import { Route as ActualitesSalaireOuDividendesSasuRouteImport } from './routes/actualites.salaire-ou-dividendes-sasu'
 import { Route as ActualitesTarifExpertComptableRouteImport } from './routes/actualites.tarif-expert-comptable'
 import { Route as ComparatifCabinetVsEnLigneRouteImport } from './routes/comparatif.cabinet-vs-en-ligne'
@@ -189,6 +190,12 @@ const ActualitesOptimisationFiscaleFinAnneeRoute =
   ActualitesOptimisationFiscaleFinAnneeRouteImport.update({
     id: '/actualites/optimisation-fiscale-fin-annee',
     path: '/actualites/optimisation-fiscale-fin-annee',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ActualitesReduireImpotsAvant31DecembreRoute =
+  ActualitesReduireImpotsAvant31DecembreRouteImport.update({
+    id: '/actualites/reduire-impots-avant-31-decembre',
+    path: '/actualites/reduire-impots-avant-31-decembre',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ActualitesSalaireOuDividendesSasuRoute =
@@ -369,6 +376,7 @@ export interface FileRoutesByFullPath {
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
+  '/actualites/reduire-impots-avant-31-decembre': typeof ActualitesReduireImpotsAvant31DecembreRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
@@ -422,6 +430,7 @@ export interface FileRoutesByTo {
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
+  '/actualites/reduire-impots-avant-31-decembre': typeof ActualitesReduireImpotsAvant31DecembreRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
@@ -477,6 +486,7 @@ export interface FileRoutesById {
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
   '/actualites/micro-entreprise-seuils-tva-2026': typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   '/actualites/optimisation-fiscale-fin-annee': typeof ActualitesOptimisationFiscaleFinAnneeRoute
+  '/actualites/reduire-impots-avant-31-decembre': typeof ActualitesReduireImpotsAvant31DecembreRoute
   '/actualites/salaire-ou-dividendes-sasu': typeof ActualitesSalaireOuDividendesSasuRoute
   '/actualites/tarif-expert-comptable': typeof ActualitesTarifExpertComptableRoute
   '/comparatif/cabinet-vs-en-ligne': typeof ComparatifCabinetVsEnLigneRoute
@@ -533,6 +543,7 @@ export interface FileRouteTypes {
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
+    | '/actualites/reduire-impots-avant-31-decembre'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
@@ -586,6 +597,7 @@ export interface FileRouteTypes {
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
+    | '/actualites/reduire-impots-avant-31-decembre'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
@@ -640,6 +652,7 @@ export interface FileRouteTypes {
     | '/actualites/loi-finances-2026'
     | '/actualites/micro-entreprise-seuils-tva-2026'
     | '/actualites/optimisation-fiscale-fin-annee'
+    | '/actualites/reduire-impots-avant-31-decembre'
     | '/actualites/salaire-ou-dividendes-sasu'
     | '/actualites/tarif-expert-comptable'
     | '/comparatif/cabinet-vs-en-ligne'
@@ -695,6 +708,7 @@ export interface RootRouteChildren {
   ActualitesLoiFinances2026Route: typeof ActualitesLoiFinances2026Route
   ActualitesMicroEntrepriseSeuilsTva2026Route: typeof ActualitesMicroEntrepriseSeuilsTva2026Route
   ActualitesOptimisationFiscaleFinAnneeRoute: typeof ActualitesOptimisationFiscaleFinAnneeRoute
+  ActualitesReduireImpotsAvant31DecembreRoute: typeof ActualitesReduireImpotsAvant31DecembreRoute
   ActualitesSalaireOuDividendesSasuRoute: typeof ActualitesSalaireOuDividendesSasuRoute
   ActualitesTarifExpertComptableRoute: typeof ActualitesTarifExpertComptableRoute
   ComparatifCabinetVsEnLigneRoute: typeof ComparatifCabinetVsEnLigneRoute
@@ -889,6 +903,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/optimisation-fiscale-fin-annee'
       fullPath: '/actualites/optimisation-fiscale-fin-annee'
       preLoaderRoute: typeof ActualitesOptimisationFiscaleFinAnneeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/reduire-impots-avant-31-decembre': {
+      id: '/actualites/reduire-impots-avant-31-decembre'
+      path: '/actualites/reduire-impots-avant-31-decembre'
+      fullPath: '/actualites/reduire-impots-avant-31-decembre'
+      preLoaderRoute: typeof ActualitesReduireImpotsAvant31DecembreRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/actualites/salaire-ou-dividendes-sasu': {
@@ -1137,6 +1158,8 @@ const rootRouteChildren: RootRouteChildren = {
     ActualitesMicroEntrepriseSeuilsTva2026Route,
   ActualitesOptimisationFiscaleFinAnneeRoute:
     ActualitesOptimisationFiscaleFinAnneeRoute,
+  ActualitesReduireImpotsAvant31DecembreRoute:
+    ActualitesReduireImpotsAvant31DecembreRoute,
   ActualitesSalaireOuDividendesSasuRoute:
     ActualitesSalaireOuDividendesSasuRoute,
   ActualitesTarifExpertComptableRoute: ActualitesTarifExpertComptableRoute,
