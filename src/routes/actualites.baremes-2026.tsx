@@ -4,7 +4,7 @@ import { ContentPage, articleJsonLd } from "@/components/site/ContentPage";
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/baremes-2026";
 const PUBLISHED = "2026-07-08";
-const UPDATED = "2026-11-01";
+const UPDATED = "2026-12-01";
 
 export const Route = createFileRoute("/actualites/baremes-2026")({
   head: () => ({
@@ -85,13 +85,14 @@ export const Route = createFileRoute("/actualites/baremes-2026")({
             "Plafond mensuel : 4 005 € (arrêté du 22 décembre 2025).",
             "Plafond annuel : 48 060 €.",
             "Utile pour calculer les cotisations TNS, retraite complémentaire, prévoyance.",
+            "En 2027 : 4 075 € par mois et 48 900 € par an (arrêté du 18 novembre 2026, Journal officiel du 28 novembre 2026).",
           ],
         },
         {
           title: "SMIC 2026",
           bullets: [
-            "SMIC horaire brut revalorisé au 1er janvier 2026.",
-            "SMIC mensuel brut sur base 35 h.",
+            "Depuis le 1er décembre 2026 : 12,51 € brut de l'heure (décret n° 2026-1082 du 25 novembre 2026), qui anticipe la revalorisation de janvier 2027.",
+            "Soit 1 897,35 € brut par mois sur la base de 35 heures.",
             "Impact direct sur les allègements généraux de cotisations.",
           ],
         },

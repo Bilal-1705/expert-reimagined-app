@@ -14,11 +14,11 @@ const SITE = "https://erkilic.fr";
 export const Route = createFileRoute("/cabinet")({
   head: () => ({
     meta: [
-      { title: "Le cabinet Erkilic : notre méthode de travail, à Juvignac" },
+      { title: "Cabinet Erkilic : devis sous 24 h, un seul interlocuteur" },
       {
         name: "description",
         content:
-          "Comment travaille le cabinet Erkilic Expertise Comptable : premier échange offert, devis sous 24 h, lettre de mission, outils en ligne, bilan présenté en rendez-vous.",
+          "Une experte-comptable inscrite à l'Ordre, un interlocuteur unique, un devis sous 24 h et un premier rendez-vous gratuit. Notre méthode, du premier échange au bilan, à Juvignac.",
       },
       { property: "og:title", content: "Le cabinet Erkilic : notre méthode de travail" },
       {

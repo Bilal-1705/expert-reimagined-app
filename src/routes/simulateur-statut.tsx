@@ -8,11 +8,11 @@ import { faqJsonLd } from "@/components/site/ContentPage";
 
 const SITE = "https://erkilic.fr";
 const PATH = "/simulateur-statut";
-const UPDATED = "2026-10-23";
+const UPDATED = "2026-12-01";
 
 /*
  * Taux 2026 utilisés pour le comparateur (ordres de grandeur, à revoir chaque année) :
- * - micro : 12,3 % (vente), 21,2 % (prestations BIC), 26,1 % (BNC SSI, depuis le 1er juillet 2026)
+ * - micro : 12,3 % (vente), 21,2 % (prestations BIC), 25,6 % (BNC SSI, depuis le 1er janvier 2026, service-public.fr F36232)
  * - plafonds micro 2026-2028 : 203 100 € (vente) et 83 600 € (services et BNC)
  * - TNS (gérant d'EURL) : cotisations d'environ 45 % de la rémunération nette
  * - assimilé salarié (président de SASU) : coût total d'environ 1,82 fois le salaire net
@@ -21,7 +21,7 @@ const UPDATED = "2026-10-23";
 const MICRO = {
   commerce: { rate: 0.123, ceiling: 203100 },
   service: { rate: 0.212, ceiling: 83600 },
-  liberal: { rate: 0.261, ceiling: 83600 },
+  liberal: { rate: 0.256, ceiling: 83600 },
 } as const;
 const TNS_RATIO = 0.45;
 const SALARY_COST_RATIO = 1.82;
@@ -520,7 +520,7 @@ function Simulator() {
               </h2>
               <ul className="space-y-2">
                 <li>
-                  Micro : 12,3 % (vente), 21,2 % (prestations BIC), 26,1 % (professions libérales
+                  Micro : 12,3 % (vente), 21,2 % (prestations BIC), 25,6 % (professions libérales
                   relevant de la SSI).
                 </li>
                 <li>

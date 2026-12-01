@@ -30,11 +30,11 @@ const faq = [
 export const Route = createFileRoute("/creation-entreprise/sasu-eurl-ei")({
   head: () => ({
     meta: [
-      { title: "Quel statut juridique choisir à Montpellier : EI, EURL ou SASU ?" },
+      { title: "Statut juridique : EI, EURL ou SASU, lequel choisir pour créer ?" },
       {
         name: "description",
         content:
-          "Comparatif SASU vs EURL vs EI pour créer sa TPE à Montpellier et Juvignac : régime social, fiscalité, dividendes, protection du patrimoine.",
+          "EI, EURL ou SASU : régime social, impôt, dividendes et protection du patrimoine. Les critères pour choisir le statut de votre entreprise, par une experte-comptable de Juvignac.",
       },
       { property: "og:title", content: "SASU, EURL ou EI : quel statut choisir ?" },
       { property: "og:url", content: `${SITE}${PATH}` },

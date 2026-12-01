@@ -4,6 +4,7 @@ import { ContentPage, articleJsonLd, faqJsonLd } from "@/components/site/Content
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/optimisation-fiscale-fin-annee";
 const PUBLISHED = "2026-11-14";
+const UPDATED = "2026-12-01";
 const TITLE = "Optimisation fiscale fin d'année : que faire avant le 31/12";
 const DESCRIPTION =
   "Optimisation fiscale de fin d'année : investissements, charges à rattacher, mécénat, rémunération du dirigeant. Les leviers licites avant la clôture.";
@@ -50,6 +51,7 @@ export const Route = createFileRoute("/actualites/optimisation-fiscale-fin-annee
           description: DESCRIPTION,
           url: `${SITE}${PATH}`,
           datePublished: PUBLISHED,
+          dateModified: UPDATED,
           image: "https://erkilic.fr/og-cabinet.jpg",
         }),
       },
@@ -70,15 +72,16 @@ export const Route = createFileRoute("/actualites/optimisation-fiscale-fin-annee
       h1="Optimisation fiscale de fin d'année :"
       italic="les leviers à actionner avant le 31 décembre"
       datePublished={PUBLISHED}
+      dateModified={UPDATED}
       intro={
         <>
           <p>
-            Si votre exercice se clôture le 31 décembre, il vous reste environ six semaines pour
-            agir sur le résultat imposable de 2026. Les leviers existent, mais ils sont plus étroits
-            qu'on ne le dit : dépenser un euro pour économiser quelques centimes d'impôt n'est
-            jamais une bonne affaire. L'objectif est de rattacher chaque charge à la bonne année, de
-            profiter des dispositifs que vous auriez utilisés de toute façon, et de préparer la
-            rémunération du dirigeant.
+            Si votre exercice se clôture le 31 décembre, vous avez jusqu'à cette date pour agir sur
+            le résultat imposable de 2026. Les leviers existent, mais ils sont plus étroits qu'on ne
+            le dit : dépenser un euro pour économiser quelques centimes d'impôt n'est jamais une
+            bonne affaire. L'objectif est de rattacher chaque charge à la bonne année, de profiter
+            des dispositifs que vous auriez utilisés de toute façon, et de préparer la rémunération
+            du dirigeant.
           </p>
           <p className="mt-4">
             Cette page s'adresse aux dirigeants de TPE et PME de Montpellier, Juvignac et de
@@ -243,8 +246,10 @@ export const Route = createFileRoute("/actualites/optimisation-fiscale-fin-annee
                 >
                   salaire ou dividendes en SASU
                 </Link>
-                . Autre échéance de novembre : la demande de dispense de l'acompte de 12,8 % sur les
-                dividendes doit parvenir à l'établissement payeur avant le 30 novembre.
+                . La dispense de l'acompte de 12,8 % sur les dividendes se demande à l'établissement
+                payeur avant le 30 novembre de l'année qui précède le versement : pour les
+                dividendes de 2027, cette date est passée ; pour ceux de 2028, la demande est à
+                faire avant le 30 novembre 2027.
               </p>
             </>
           ),

@@ -4,7 +4,7 @@ import { ContentPage, articleJsonLd, faqJsonLd } from "@/components/site/Content
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/cfe-montpellier";
 const PUBLISHED = "2026-10-31";
-const UPDATED = "2026-10-31";
+const UPDATED = "2026-12-01";
 
 const faq = [
   {
@@ -25,7 +25,7 @@ const faq = [
   },
   {
     q: "Que risque-t-on en payant la CFE en retard ?",
-    a: "Une majoration de 5 % des sommes non payées (article 1731 du CGI), à laquelle peut s'ajouter l'intérêt de retard. Sur une CFE de 600 €, la majoration représente 30 €. Pour l'éviter sans y penser, vous pouvez opter pour le prélèvement à l'échéance jusqu'au 30 novembre.",
+    a: "Une majoration de 5 % des sommes non payées (article 1731 du CGI), à laquelle peut s'ajouter l'intérêt de retard. Sur une CFE de 600 €, la majoration représente 30 €. La date limite de paiement est le 15 décembre : passé le 30 novembre, il n'est plus possible d'opter pour le prélèvement à l'échéance, il faut donc payer en ligne sur l'espace professionnel impots.gouv.fr.",
   },
 ];
 
@@ -287,11 +287,25 @@ export const Route = createFileRoute("/actualites/cfe-montpellier")({
           title: "Sources",
           body: (
             <p className="text-sm text-ink/70">
-              Service-public.fr (Entreprendre), fiches « Cotisation foncière des entreprises » et «
-              CFE du micro-entrepreneur », vérifiées respectivement le 2 avril et le 26 mars 2026
-              (barème 2026 de la base minimum, exonérations, échéances de paiement, déclaration
-              1447-C-SD) ; article 1647 D du CGI (base minimum) ; article 1731 du CGI et BOFiP
-              (majoration de 5 %). Pour estimer l'effet de la CFE selon votre statut, utilisez notre{" "}
+              Service-public.fr (Entreprendre), fiches{" "}
+              <a
+                href="https://entreprendre.service-public.gouv.fr/vosdroits/F23547"
+                className="underline underline-offset-4"
+              >
+                « Cotisation foncière des entreprises » (F23547)
+              </a>{" "}
+              et{" "}
+              <a
+                href="https://entreprendre.service-public.gouv.fr/vosdroits/F23999"
+                className="underline underline-offset-4"
+              >
+                « CFE du micro-entrepreneur » (F23999)
+              </a>
+              , mises à jour par Service-public.fr le 2 avril et le 26 mars 2026, consultées le 31
+              octobre 2026 (barème 2026 de la base minimum, exonérations, échéances de paiement,
+              déclaration 1447-C-SD) ; article 1647 D du CGI (base minimum) ; article 1731 du CGI et
+              BOFiP (majoration de 5 %). Pour estimer l'effet de la CFE selon votre statut, utilisez
+              notre{" "}
               <Link to="/simulateur-statut" className="underline underline-offset-4">
                 simulateur de statut juridique
               </Link>{" "}
