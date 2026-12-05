@@ -257,13 +257,25 @@ export const Route = createFileRoute("/actualites/tarif-expert-comptable")({
         {
           title: "Cinq questions à poser avant de signer",
           body: (
-            <ol className="mt-3 list-decimal pl-6 space-y-2">
-              <li>Le bilan, la liasse fiscale et la déclaration de TVA sont-ils inclus ?</li>
-              <li>Combien de rendez-vous ou d'heures de conseil sont compris ?</li>
-              <li>Qui est mon interlocuteur, et sous quel délai répond-il ?</li>
-              <li>Le prix est-il indexé chaque année, et selon quelle règle ?</li>
-              <li>Comment et quand puis-je résilier la lettre de mission ?</li>
-            </ol>
+            <>
+              <ol className="mt-3 list-decimal pl-6 space-y-2">
+                <li>Le bilan, la liasse fiscale et la déclaration de TVA sont-ils inclus ?</li>
+                <li>Combien de rendez-vous ou d'heures de conseil sont compris ?</li>
+                <li>Qui est mon interlocuteur, et sous quel délai répond-il ?</li>
+                <li>Le prix est-il indexé chaque année, et selon quelle règle ?</li>
+                <li>Comment et quand puis-je résilier la lettre de mission ?</li>
+              </ol>
+              <p className="mt-4">
+                Vous êtes déjà accompagné ? Voyez la procédure pour{" "}
+                <Link
+                  to="/actualites/changer-expert-comptable"
+                  className="font-bold underline underline-offset-4"
+                >
+                  changer d'expert-comptable
+                </Link>
+                .
+              </p>
+            </>
           ),
         },
         {

@@ -28,6 +28,7 @@ import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ActualitesIndexRouteImport } from './routes/actualites.index'
 import { Route as ActualitesBaremes2026RouteImport } from './routes/actualites.baremes-2026'
 import { Route as ActualitesCfeMontpellierRouteImport } from './routes/actualites.cfe-montpellier'
+import { Route as ActualitesChangerExpertComptableRouteImport } from './routes/actualites.changer-expert-comptable'
 import { Route as ActualitesDeclarationRevenus2026RouteImport } from './routes/actualites.declaration-revenus-2026'
 import { Route as ActualitesFacturationElectroniqueRouteImport } from './routes/actualites.facturation-electronique'
 import { Route as ActualitesLoiFinances2026RouteImport } from './routes/actualites.loi-finances-2026'
@@ -160,6 +161,12 @@ const ActualitesCfeMontpellierRoute =
   ActualitesCfeMontpellierRouteImport.update({
     id: '/actualites/cfe-montpellier',
     path: '/actualites/cfe-montpellier',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ActualitesChangerExpertComptableRoute =
+  ActualitesChangerExpertComptableRouteImport.update({
+    id: '/actualites/changer-expert-comptable',
+    path: '/actualites/changer-expert-comptable',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ActualitesDeclarationRevenus2026Route =
@@ -371,6 +378,7 @@ export interface FileRoutesByFullPath {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
+  '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -425,6 +433,7 @@ export interface FileRoutesByTo {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
+  '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -481,6 +490,7 @@ export interface FileRoutesById {
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
+  '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -538,6 +548,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
+    | '/actualites/changer-expert-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -592,6 +603,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
+    | '/actualites/changer-expert-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -647,6 +659,7 @@ export interface FileRouteTypes {
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
+    | '/actualites/changer-expert-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -703,6 +716,7 @@ export interface RootRouteChildren {
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ActualitesBaremes2026Route: typeof ActualitesBaremes2026Route
   ActualitesCfeMontpellierRoute: typeof ActualitesCfeMontpellierRoute
+  ActualitesChangerExpertComptableRoute: typeof ActualitesChangerExpertComptableRoute
   ActualitesDeclarationRevenus2026Route: typeof ActualitesDeclarationRevenus2026Route
   ActualitesFacturationElectroniqueRoute: typeof ActualitesFacturationElectroniqueRoute
   ActualitesLoiFinances2026Route: typeof ActualitesLoiFinances2026Route
@@ -868,6 +882,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/cfe-montpellier'
       fullPath: '/actualites/cfe-montpellier'
       preLoaderRoute: typeof ActualitesCfeMontpellierRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/changer-expert-comptable': {
+      id: '/actualites/changer-expert-comptable'
+      path: '/actualites/changer-expert-comptable'
+      fullPath: '/actualites/changer-expert-comptable'
+      preLoaderRoute: typeof ActualitesChangerExpertComptableRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/actualites/declaration-revenus-2026': {
@@ -1150,6 +1171,7 @@ const rootRouteChildren: RootRouteChildren = {
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   ActualitesBaremes2026Route: ActualitesBaremes2026Route,
   ActualitesCfeMontpellierRoute: ActualitesCfeMontpellierRoute,
+  ActualitesChangerExpertComptableRoute: ActualitesChangerExpertComptableRoute,
   ActualitesDeclarationRevenus2026Route: ActualitesDeclarationRevenus2026Route,
   ActualitesFacturationElectroniqueRoute:
     ActualitesFacturationElectroniqueRoute,

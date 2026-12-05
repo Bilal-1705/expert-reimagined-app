@@ -12,7 +12,7 @@ const LASTMOD: Record<string, string> = {
   "/a-propos": "2026-10-24",
   "/guide": "2026-10-23",
   "/comparatifs": "2026-08-16",
-  "/faq": "2026-10-23",
+  "/faq": "2026-12-05",
   "/contact": "2026-10-23",
   "/pack/createur": "2026-10-23",
   "/pack/auto-entrepreneur": "2026-10-23",
@@ -26,7 +26,7 @@ const LASTMOD: Record<string, string> = {
   "/expert-comptable-juvignac": "2026-10-23",
   "/expert-comptable-montpellier": "2026-10-23",
   "/expert-comptable-pennylane": "2026-10-23",
-  "/services/comptabilite": "2026-10-23",
+  "/services/comptabilite": "2026-12-05",
   "/services/social-juridique": "2026-10-23",
   "/services/conseil-gestion": "2026-10-23",
   "/secteur/commerce-ecommerce": "2026-10-23",
@@ -49,11 +49,12 @@ const LASTMOD: Record<string, string> = {
   "/actualites/cfe-montpellier": "2026-12-01",
   "/actualites/salaire-ou-dividendes-sasu": "2026-11-07",
   "/actualites/optimisation-fiscale-fin-annee": "2026-12-01",
-  "/actualites/tarif-expert-comptable": "2026-11-21",
+  "/actualites/tarif-expert-comptable": "2026-12-05",
   "/actualites/reduire-impots-avant-31-decembre": "2026-11-29",
   "/services/fiscalite-tva": "2026-11-01",
   "/creation-entreprise/juvignac": "2026-10-31",
-  "/actualites": "2026-11-29",
+  "/actualites": "2026-12-05",
+  "/actualites/changer-expert-comptable": "2026-12-05",
 };
 
 const entries = [
@@ -134,6 +135,11 @@ const entries = [
   },
   {
     path: "/actualites/reduire-impots-avant-31-decembre",
+    priority: "0.9",
+    changefreq: "monthly" as const,
+  },
+  {
+    path: "/actualites/changer-expert-comptable",
     priority: "0.9",
     changefreq: "monthly" as const,
   },

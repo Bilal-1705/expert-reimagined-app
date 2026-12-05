@@ -181,6 +181,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Prix d'un expert-comptable en 2026",
     desc: "Honoraires libres, fourchettes par statut, devis à comparer.",
   },
+  "/actualites/changer-expert-comptable": {
+    to: "/actualites/changer-expert-comptable",
+    label: "Changer d'expert-comptable",
+    desc: "Préavis, courrier, reprise du dossier et documents à récupérer.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -247,6 +252,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/changer-expert-comptable",
     "/actualites/reduire-impots-avant-31-decembre",
     "/actualites/tarif-expert-comptable",
     "/actualites/optimisation-fiscale-fin-annee",

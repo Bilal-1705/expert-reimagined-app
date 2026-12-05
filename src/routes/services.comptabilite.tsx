@@ -1,4 +1,4 @@
-import { createFileRoute } from "@tanstack/react-router";
+import { createFileRoute, Link } from "@tanstack/react-router";
 import { ContentPage } from "@/components/site/ContentPage";
 
 const SITE = "https://erkilic.fr";
@@ -99,7 +99,15 @@ export const Route = createFileRoute("/services/comptabilite")({
               nous définissons ensemble le périmètre de la mission et établissons un devis. Vous
               transmettez vos pièces selon un rythme convenu (mensuel, trimestriel), nous tenons et
               contrôlons vos comptes, puis nous nous retrouvons pour commenter le bilan. En cours
-              d'année, votre interlocuteur reste joignable au 09 72 54 07 71.
+              d'année, votre interlocuteur reste joignable au 09 72 54 07 71. Vous avez déjà un
+              cabinet ? Voici comment{" "}
+              <Link
+                to="/actualites/changer-expert-comptable"
+                className="font-bold underline underline-offset-4"
+              >
+                changer d'expert-comptable
+              </Link>
+              .
             </p>
           ),
         },

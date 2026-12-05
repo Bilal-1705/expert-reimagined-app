@@ -93,6 +93,13 @@ const news: Item[] = [
 
 const analyses: Item[] = [
   {
+    to: "/actualites/changer-expert-comptable",
+    tag: "Outils",
+    title: "Changer d'expert-comptable : la procédure pas à pas",
+    excerpt:
+      "Lettre de mission, préavis, courrier de résiliation, reprise du dossier par le nouveau cabinet et documents à récupérer.",
+  },
+  {
     to: "/actualites/tarif-expert-comptable",
     tag: "Outils",
     title: "Prix d'un expert-comptable en 2026 : tarifs et devis",

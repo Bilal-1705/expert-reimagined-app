@@ -113,7 +113,7 @@ const faq = [
   {
     q: "Combien de temps dois-je conserver mes documents comptables ?",
     plain:
-      "10 ans pour les documents comptables (livres, factures, bilans), 6 ans pour les documents fiscaux (IS, TVA, IR pro), 5 ans pour les documents sociaux (bulletins de paie), 30 ans pour les documents relatifs à un immeuble. Un expert-comptable centralise l'archivage numérique et vous met en conformité RGPD.",
+      "10 ans pour les documents comptables (livres, factures, bilans), 6 ans pour les documents fiscaux (IS, TVA, IR pro), portés à 10 ans pour ceux dont le délai de conservation expire après le 1er janvier 2027 (loi du 25 juin 2026), 5 ans pour les documents sociaux (bulletins de paie), 30 ans pour les documents relatifs à un immeuble. Un expert-comptable centralise l'archivage numérique et vous met en conformité RGPD.",
   },
   {
     q: "Comment déclarer les revenus d'une SCI familiale à l'IR ?",
@@ -138,7 +138,7 @@ const faq = [
   {
     q: "Puis-je changer d'expert-comptable en cours d'année ?",
     plain:
-      "Oui, à tout moment. La lettre de mission encadre le préavis (souvent 3 mois). Le nouveau cabinet reprend contact avec l'ancien pour récupérer les pièces (loi anti-blanchiment). Le cabinet Erkilic Expertise Comptable reprend régulièrement des dossiers en cours et remet à plat le premier bilan.",
+      "Oui, à tout moment. La lettre de mission encadre le préavis (souvent 3 mois). Le nouveau cabinet reprend contact avec l'ancien pour récupérer les pièces (le code de déontologie l'oblige à informer son prédécesseur avant d'accepter la mission). Le cabinet Erkilic Expertise Comptable reprend régulièrement des dossiers en cours et remet à plat le premier bilan.",
   },
 ];
 
