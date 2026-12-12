@@ -29,6 +29,7 @@ import { Route as ActualitesIndexRouteImport } from './routes/actualites.index'
 import { Route as ActualitesBaremes2026RouteImport } from './routes/actualites.baremes-2026'
 import { Route as ActualitesCfeMontpellierRouteImport } from './routes/actualites.cfe-montpellier'
 import { Route as ActualitesChangerExpertComptableRouteImport } from './routes/actualites.changer-expert-comptable'
+import { Route as ActualitesClotureExerciceComptableRouteImport } from './routes/actualites.cloture-exercice-comptable'
 import { Route as ActualitesDeclarationRevenus2026RouteImport } from './routes/actualites.declaration-revenus-2026'
 import { Route as ActualitesFacturationElectroniqueRouteImport } from './routes/actualites.facturation-electronique'
 import { Route as ActualitesLoiFinances2026RouteImport } from './routes/actualites.loi-finances-2026'
@@ -167,6 +168,12 @@ const ActualitesChangerExpertComptableRoute =
   ActualitesChangerExpertComptableRouteImport.update({
     id: '/actualites/changer-expert-comptable',
     path: '/actualites/changer-expert-comptable',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ActualitesClotureExerciceComptableRoute =
+  ActualitesClotureExerciceComptableRouteImport.update({
+    id: '/actualites/cloture-exercice-comptable',
+    path: '/actualites/cloture-exercice-comptable',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ActualitesDeclarationRevenus2026Route =
@@ -379,6 +386,7 @@ export interface FileRoutesByFullPath {
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
+  '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -434,6 +442,7 @@ export interface FileRoutesByTo {
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
+  '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -491,6 +500,7 @@ export interface FileRoutesById {
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
+  '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
   '/actualites/declaration-revenus-2026': typeof ActualitesDeclarationRevenus2026Route
   '/actualites/facturation-electronique': typeof ActualitesFacturationElectroniqueRoute
   '/actualites/loi-finances-2026': typeof ActualitesLoiFinances2026Route
@@ -549,6 +559,7 @@ export interface FileRouteTypes {
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
+    | '/actualites/cloture-exercice-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -604,6 +615,7 @@ export interface FileRouteTypes {
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
+    | '/actualites/cloture-exercice-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -660,6 +672,7 @@ export interface FileRouteTypes {
     | '/actualites/baremes-2026'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
+    | '/actualites/cloture-exercice-comptable'
     | '/actualites/declaration-revenus-2026'
     | '/actualites/facturation-electronique'
     | '/actualites/loi-finances-2026'
@@ -717,6 +730,7 @@ export interface RootRouteChildren {
   ActualitesBaremes2026Route: typeof ActualitesBaremes2026Route
   ActualitesCfeMontpellierRoute: typeof ActualitesCfeMontpellierRoute
   ActualitesChangerExpertComptableRoute: typeof ActualitesChangerExpertComptableRoute
+  ActualitesClotureExerciceComptableRoute: typeof ActualitesClotureExerciceComptableRoute
   ActualitesDeclarationRevenus2026Route: typeof ActualitesDeclarationRevenus2026Route
   ActualitesFacturationElectroniqueRoute: typeof ActualitesFacturationElectroniqueRoute
   ActualitesLoiFinances2026Route: typeof ActualitesLoiFinances2026Route
@@ -889,6 +903,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/changer-expert-comptable'
       fullPath: '/actualites/changer-expert-comptable'
       preLoaderRoute: typeof ActualitesChangerExpertComptableRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/cloture-exercice-comptable': {
+      id: '/actualites/cloture-exercice-comptable'
+      path: '/actualites/cloture-exercice-comptable'
+      fullPath: '/actualites/cloture-exercice-comptable'
+      preLoaderRoute: typeof ActualitesClotureExerciceComptableRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/actualites/declaration-revenus-2026': {
@@ -1172,6 +1193,8 @@ const rootRouteChildren: RootRouteChildren = {
   ActualitesBaremes2026Route: ActualitesBaremes2026Route,
   ActualitesCfeMontpellierRoute: ActualitesCfeMontpellierRoute,
   ActualitesChangerExpertComptableRoute: ActualitesChangerExpertComptableRoute,
+  ActualitesClotureExerciceComptableRoute:
+    ActualitesClotureExerciceComptableRoute,
   ActualitesDeclarationRevenus2026Route: ActualitesDeclarationRevenus2026Route,
   ActualitesFacturationElectroniqueRoute:
     ActualitesFacturationElectroniqueRoute,

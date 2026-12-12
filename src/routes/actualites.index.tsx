@@ -93,6 +93,13 @@ const news: Item[] = [
 
 const analyses: Item[] = [
   {
+    to: "/actualites/cloture-exercice-comptable",
+    tag: "Outils",
+    title: "Clôture d'exercice comptable : pièces et dates 2027",
+    excerpt:
+      "Inventaire de fin d'année, pièces à fournir à l'expert-comptable, date de la liasse fiscale, dernière CA12 et dépôt des comptes.",
+  },
+  {
     to: "/actualites/changer-expert-comptable",
     tag: "Outils",
     title: "Changer d'expert-comptable : la procédure pas à pas",

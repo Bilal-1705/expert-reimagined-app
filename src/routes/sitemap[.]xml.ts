@@ -26,7 +26,7 @@ const LASTMOD: Record<string, string> = {
   "/expert-comptable-juvignac": "2026-10-23",
   "/expert-comptable-montpellier": "2026-10-23",
   "/expert-comptable-pennylane": "2026-10-23",
-  "/services/comptabilite": "2026-12-05",
+  "/services/comptabilite": "2026-12-12",
   "/services/social-juridique": "2026-10-23",
   "/services/conseil-gestion": "2026-10-23",
   "/secteur/commerce-ecommerce": "2026-10-23",
@@ -41,7 +41,7 @@ const LASTMOD: Record<string, string> = {
   "/comparatif/cabinet-vs-en-ligne": "2026-10-23",
   "/comparatif/eurl-vs-sasu": "2026-10-23",
   "/simulateur-statut": "2026-12-01",
-  "/actualites/loi-finances-2026": "2026-10-23",
+  "/actualites/loi-finances-2026": "2026-12-12",
   "/actualites/baremes-2026": "2026-12-01",
   "/actualites/facturation-electronique": "2026-11-01",
   "/actualites/declaration-revenus-2026": "2026-11-01",
@@ -51,10 +51,11 @@ const LASTMOD: Record<string, string> = {
   "/actualites/optimisation-fiscale-fin-annee": "2026-12-01",
   "/actualites/tarif-expert-comptable": "2026-12-05",
   "/actualites/reduire-impots-avant-31-decembre": "2026-11-29",
-  "/services/fiscalite-tva": "2026-11-01",
+  "/services/fiscalite-tva": "2026-12-12",
   "/creation-entreprise/juvignac": "2026-10-31",
-  "/actualites": "2026-12-05",
+  "/actualites": "2026-12-12",
   "/actualites/changer-expert-comptable": "2026-12-05",
+  "/actualites/cloture-exercice-comptable": "2026-12-12",
 };
 
 const entries = [
@@ -140,6 +141,11 @@ const entries = [
   },
   {
     path: "/actualites/changer-expert-comptable",
+    priority: "0.9",
+    changefreq: "monthly" as const,
+  },
+  {
+    path: "/actualites/cloture-exercice-comptable",
     priority: "0.9",
     changefreq: "monthly" as const,
   },

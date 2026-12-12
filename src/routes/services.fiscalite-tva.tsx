@@ -66,6 +66,13 @@ export const Route = createFileRoute("/services/fiscalite-tva")({
           >
             optimisation fiscale de fin d'année
           </Link>
+          . Pour les pièces et les dates du bilan, voir la{" "}
+          <Link
+            to="/actualites/cloture-exercice-comptable"
+            className="font-bold underline underline-offset-4"
+          >
+            clôture d'exercice comptable
+          </Link>
           .
         </p>
       }
@@ -73,7 +80,7 @@ export const Route = createFileRoute("/services/fiscalite-tva")({
         {
           title: "Pour qui ?",
           bullets: [
-            "Entreprises assujetties à la TVA (régime réel normal ou simplifié).",
+            "Entreprises assujetties à la TVA au réel (le régime simplifié disparaît au 1er janvier 2027).",
             "Sociétés à l'IS souhaitant optimiser leur résultat imposable en toute légalité.",
             "Indépendants confrontés à un franchissement de seuil de TVA.",
             "Entreprises contrôlées par l'administration fiscale.",

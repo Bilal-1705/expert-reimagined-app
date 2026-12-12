@@ -4,7 +4,7 @@ import { ContentPage, articleJsonLd } from "@/components/site/ContentPage";
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/loi-finances-2026";
 const PUBLISHED = "2026-07-08";
-const UPDATED = "2026-07-08";
+const UPDATED = "2026-12-12";
 
 export const Route = createFileRoute("/actualites/loi-finances-2026")({
   head: () => ({
@@ -81,7 +81,7 @@ export const Route = createFileRoute("/actualites/loi-finances-2026")({
           title: "TVA & seuils",
           bullets: [
             "Nouveaux seuils de la franchise en base à surveiller dès le premier euro de dépassement.",
-            "Alignement progressif du régime simplifié sur le réel normal.",
+            "Suppression du régime simplifié de TVA au 1er janvier 2027 : passage au réel normal (CA3).",
             "Facturation électronique obligatoire par vagues 2026-2027 (voir notre page dédiée).",
           ],
         },

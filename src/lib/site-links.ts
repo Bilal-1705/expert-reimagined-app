@@ -186,6 +186,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Changer d'expert-comptable",
     desc: "Préavis, courrier, reprise du dossier et documents à récupérer.",
   },
+  "/actualites/cloture-exercice-comptable": {
+    to: "/actualites/cloture-exercice-comptable",
+    label: "Clôture d'exercice comptable",
+    desc: "Inventaire, pièces à fournir, liasse fiscale et dépôt des comptes.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -252,6 +257,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/cloture-exercice-comptable",
     "/actualites/changer-expert-comptable",
     "/actualites/reduire-impots-avant-31-decembre",
     "/actualites/tarif-expert-comptable",

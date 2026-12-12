@@ -107,7 +107,14 @@ export const Route = createFileRoute("/services/comptabilite")({
               >
                 changer d'expert-comptable
               </Link>
-              .
+              . En fin d'année, notre guide de la{" "}
+              <Link
+                to="/actualites/cloture-exercice-comptable"
+                className="font-bold underline underline-offset-4"
+              >
+                clôture d'exercice comptable
+              </Link>{" "}
+              liste les pièces et les dates.
             </p>
           ),
         },
