@@ -191,6 +191,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Clôture d'exercice comptable",
     desc: "Inventaire, pièces à fournir, liasse fiscale et dépôt des comptes.",
   },
+  "/actualites/quand-creer-son-entreprise": {
+    to: "/actualites/quand-creer-son-entreprise",
+    label: "Quand créer son entreprise : décembre ou janvier ?",
+    desc: "Premier exercice, CFE et seuil micro selon la date de création.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -215,6 +220,7 @@ export const LINKS: Record<string, SiteLink> = {
 
 const CLUSTERS: Record<string, string[]> = {
   creation: [
+    "/actualites/quand-creer-son-entreprise",
     "/simulateur-statut",
     "/comparatif/eurl-vs-sasu",
     "/creation-entreprise/sasu-eurl-ei",
@@ -257,6 +263,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/quand-creer-son-entreprise",
     "/actualites/cloture-exercice-comptable",
     "/actualites/changer-expert-comptable",
     "/actualites/reduire-impots-avant-31-decembre",

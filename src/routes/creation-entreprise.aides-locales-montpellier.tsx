@@ -105,6 +105,16 @@ export const Route = createFileRoute("/creation-entreprise/aides-locales-montpel
                 micro-entrepreneurs au 1er juillet 2026. Le cabinet vérifie votre éligibilité au cas
                 par cas avant de l'intégrer au prévisionnel.
               </p>
+              <p>
+                La date de création compte aussi : pour choisir entre décembre et janvier, lisez{" "}
+                <Link
+                  to="/actualites/quand-creer-son-entreprise"
+                  className="font-bold underline underline-offset-4"
+                >
+                  quand créer son entreprise
+                </Link>
+                .
+              </p>
             </>
           ),
         },

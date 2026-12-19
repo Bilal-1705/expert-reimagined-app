@@ -53,9 +53,10 @@ const LASTMOD: Record<string, string> = {
   "/actualites/reduire-impots-avant-31-decembre": "2026-11-29",
   "/services/fiscalite-tva": "2026-12-12",
   "/creation-entreprise/juvignac": "2026-10-31",
-  "/actualites": "2026-12-12",
+  "/actualites": "2026-12-19",
   "/actualites/changer-expert-comptable": "2026-12-05",
   "/actualites/cloture-exercice-comptable": "2026-12-12",
+  "/actualites/quand-creer-son-entreprise": "2026-12-19",
 };
 
 const entries = [
@@ -146,6 +147,11 @@ const entries = [
   },
   {
     path: "/actualites/cloture-exercice-comptable",
+    priority: "0.9",
+    changefreq: "monthly" as const,
+  },
+  {
+    path: "/actualites/quand-creer-son-entreprise",
     priority: "0.9",
     changefreq: "monthly" as const,
   },

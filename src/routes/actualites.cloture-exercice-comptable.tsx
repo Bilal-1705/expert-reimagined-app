@@ -88,7 +88,12 @@ export const Route = createFileRoute("/actualites/cloture-exercice-comptable")({
           </p>
           <p className="mt-4">
             Cette page est écrite pour les dirigeants de TPE, les artisans, les commerçants et les
-            indépendants au régime réel à Montpellier, à Juvignac et dans l'Hérault.
+            indépendants au régime réel à Montpellier, à Juvignac et dans l'Hérault. Vous créez
+            votre société ? Voyez{" "}
+            <Link to="/actualites/quand-creer-son-entreprise" className={LINK}>
+              la durée du premier exercice
+            </Link>
+            .
           </p>
         </>
       }

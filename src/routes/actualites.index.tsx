@@ -93,6 +93,13 @@ const news: Item[] = [
 
 const analyses: Item[] = [
   {
+    to: "/actualites/quand-creer-son-entreprise",
+    tag: "Création",
+    title: "Quand créer son entreprise : décembre ou janvier ?",
+    excerpt:
+      "Premier exercice, CFE, seuil micro au prorata et ACRE : ce que change la date de création, avec des exemples chiffrés.",
+  },
+  {
     to: "/actualites/cloture-exercice-comptable",
     tag: "Outils",
     title: "Clôture d'exercice comptable : pièces et dates 2027",
