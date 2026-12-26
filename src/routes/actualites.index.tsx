@@ -18,6 +18,14 @@ type Item = {
 
 const news: Item[] = [
   {
+    to: "/actualites/calendrier-fiscal",
+    tag: "Actualité",
+    date: "2026-12-26",
+    title: "Calendrier fiscal entreprise 2027 : toutes les dates",
+    excerpt:
+      "TVA, acomptes d'IS, liasse, DAS2, CFE et CVAE : les échéances mois par mois pour un exercice clos au 31 décembre.",
+  },
+  {
     to: "/actualites/reduire-impots-avant-31-decembre",
     tag: "Actualité",
     date: "2026-11-29",

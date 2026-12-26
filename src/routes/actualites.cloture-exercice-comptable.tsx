@@ -327,6 +327,10 @@ export const Route = createFileRoute("/actualites/cloture-exercice-comptable")({
                 <Link to="/actualites/salaire-ou-dividendes-sasu" className={LINK}>
                   salaire ou dividendes en SASU
                 </Link>
+                . Les autres dates de l'année sont réunies dans le{" "}
+                <Link to="/actualites/calendrier-fiscal" className={LINK}>
+                  calendrier fiscal 2027
+                </Link>
                 .
               </p>
             </>

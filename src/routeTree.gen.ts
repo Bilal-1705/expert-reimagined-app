@@ -27,6 +27,7 @@ import { Route as SimulateurStatutRouteImport } from './routes/simulateur-statut
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as ActualitesIndexRouteImport } from './routes/actualites.index'
 import { Route as ActualitesBaremes2026RouteImport } from './routes/actualites.baremes-2026'
+import { Route as ActualitesCalendrierFiscalRouteImport } from './routes/actualites.calendrier-fiscal'
 import { Route as ActualitesCfeMontpellierRouteImport } from './routes/actualites.cfe-montpellier'
 import { Route as ActualitesChangerExpertComptableRouteImport } from './routes/actualites.changer-expert-comptable'
 import { Route as ActualitesClotureExerciceComptableRouteImport } from './routes/actualites.cloture-exercice-comptable'
@@ -159,6 +160,12 @@ const ActualitesBaremes2026Route = ActualitesBaremes2026RouteImport.update({
   path: '/actualites/baremes-2026',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ActualitesCalendrierFiscalRoute =
+  ActualitesCalendrierFiscalRouteImport.update({
+    id: '/actualites/calendrier-fiscal',
+    path: '/actualites/calendrier-fiscal',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ActualitesCfeMontpellierRoute =
   ActualitesCfeMontpellierRouteImport.update({
     id: '/actualites/cfe-montpellier',
@@ -391,6 +398,7 @@ export interface FileRoutesByFullPath {
   '/simulateur-statut': typeof SimulateurStatutRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
+  '/actualites/calendrier-fiscal': typeof ActualitesCalendrierFiscalRoute
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
@@ -448,6 +456,7 @@ export interface FileRoutesByTo {
   '/simulateur-statut': typeof SimulateurStatutRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
+  '/actualites/calendrier-fiscal': typeof ActualitesCalendrierFiscalRoute
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
@@ -507,6 +516,7 @@ export interface FileRoutesById {
   '/simulateur-statut': typeof SimulateurStatutRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/actualites/baremes-2026': typeof ActualitesBaremes2026Route
+  '/actualites/calendrier-fiscal': typeof ActualitesCalendrierFiscalRoute
   '/actualites/cfe-montpellier': typeof ActualitesCfeMontpellierRoute
   '/actualites/changer-expert-comptable': typeof ActualitesChangerExpertComptableRoute
   '/actualites/cloture-exercice-comptable': typeof ActualitesClotureExerciceComptableRoute
@@ -567,6 +577,7 @@ export interface FileRouteTypes {
     | '/simulateur-statut'
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
+    | '/actualites/calendrier-fiscal'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
     | '/actualites/cloture-exercice-comptable'
@@ -624,6 +635,7 @@ export interface FileRouteTypes {
     | '/simulateur-statut'
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
+    | '/actualites/calendrier-fiscal'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
     | '/actualites/cloture-exercice-comptable'
@@ -682,6 +694,7 @@ export interface FileRouteTypes {
     | '/simulateur-statut'
     | '/sitemap.xml'
     | '/actualites/baremes-2026'
+    | '/actualites/calendrier-fiscal'
     | '/actualites/cfe-montpellier'
     | '/actualites/changer-expert-comptable'
     | '/actualites/cloture-exercice-comptable'
@@ -741,6 +754,7 @@ export interface RootRouteChildren {
   SimulateurStatutRoute: typeof SimulateurStatutRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   ActualitesBaremes2026Route: typeof ActualitesBaremes2026Route
+  ActualitesCalendrierFiscalRoute: typeof ActualitesCalendrierFiscalRoute
   ActualitesCfeMontpellierRoute: typeof ActualitesCfeMontpellierRoute
   ActualitesChangerExpertComptableRoute: typeof ActualitesChangerExpertComptableRoute
   ActualitesClotureExerciceComptableRoute: typeof ActualitesClotureExerciceComptableRoute
@@ -903,6 +917,13 @@ declare module '@tanstack/react-router' {
       path: '/actualites/baremes-2026'
       fullPath: '/actualites/baremes-2026'
       preLoaderRoute: typeof ActualitesBaremes2026RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/actualites/calendrier-fiscal': {
+      id: '/actualites/calendrier-fiscal'
+      path: '/actualites/calendrier-fiscal'
+      fullPath: '/actualites/calendrier-fiscal'
+      preLoaderRoute: typeof ActualitesCalendrierFiscalRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/actualites/cfe-montpellier': {
@@ -1212,6 +1233,7 @@ const rootRouteChildren: RootRouteChildren = {
   SimulateurStatutRoute: SimulateurStatutRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   ActualitesBaremes2026Route: ActualitesBaremes2026Route,
+  ActualitesCalendrierFiscalRoute: ActualitesCalendrierFiscalRoute,
   ActualitesCfeMontpellierRoute: ActualitesCfeMontpellierRoute,
   ActualitesChangerExpertComptableRoute: ActualitesChangerExpertComptableRoute,
   ActualitesClotureExerciceComptableRoute:

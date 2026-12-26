@@ -73,6 +73,13 @@ export const Route = createFileRoute("/services/fiscalite-tva")({
           >
             clôture d'exercice comptable
           </Link>
+          . Toutes les dates sont dans le{" "}
+          <Link
+            to="/actualites/calendrier-fiscal"
+            className="font-bold underline underline-offset-4"
+          >
+            calendrier fiscal 2027
+          </Link>
           .
         </p>
       }

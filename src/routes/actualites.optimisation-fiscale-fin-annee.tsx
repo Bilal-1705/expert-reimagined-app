@@ -4,7 +4,7 @@ import { ContentPage, articleJsonLd, faqJsonLd } from "@/components/site/Content
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/optimisation-fiscale-fin-annee";
 const PUBLISHED = "2026-11-14";
-const UPDATED = "2026-12-01";
+const UPDATED = "2026-12-26";
 const TITLE = "Optimisation fiscale fin d'année : que faire avant le 31/12";
 const DESCRIPTION =
   "Optimisation fiscale de fin d'année : investissements, charges à rattacher, mécénat, rémunération du dirigeant. Les leviers licites avant la clôture.";
@@ -28,7 +28,7 @@ const faq = [
   },
   {
     q: "Le PLF 2027 change-t-il ces règles pour la clôture 2026 ?",
-    a: "Le projet de loi de finances pour 2027 est en discussion au Parlement. Ses mesures ne s'appliquent qu'une fois la loi votée et promulguée, et souvent aux exercices ouverts après le 1er janvier 2027. Pour une clôture au 31 décembre 2026, ce sont les règles en vigueur qui comptent. Le cabinet surveille le texte et met cette page à jour si une mesure touche l'exercice en cours.",
+    a: "Le budget 2027 a été adopté par le Parlement le 18 décembre 2026 et soumis au Conseil constitutionnel : au 26 décembre, il n'était pas promulgué. Ses mesures ne s'appliquent qu'une fois la loi votée et promulguée, et souvent aux exercices ouverts après le 1er janvier 2027. Pour une clôture au 31 décembre 2026, ce sont les règles en vigueur qui comptent. Le cabinet surveille le texte et met cette page à jour si une mesure touche l'exercice en cours.",
   },
 ];
 
@@ -300,8 +300,9 @@ export const Route = createFileRoute("/actualites/optimisation-fiscale-fin-annee
                 .
               </p>
               <p className="mt-4">
-                Le projet de loi de finances pour 2027 est en cours d'examen. Tant qu'il n'est pas
-                voté, il ne modifie pas votre clôture de décembre 2026.
+                Le budget 2027 a été adopté par le Parlement le 18 décembre 2026 et soumis au
+                Conseil constitutionnel : au 26 décembre, il n'était pas promulgué. La clôture de
+                décembre 2026 se prépare avec les règles en vigueur.
               </p>
             </>
           ),

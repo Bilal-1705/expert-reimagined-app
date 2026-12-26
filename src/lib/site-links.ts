@@ -196,6 +196,11 @@ export const LINKS: Record<string, SiteLink> = {
     label: "Quand créer son entreprise : décembre ou janvier ?",
     desc: "Premier exercice, CFE et seuil micro selon la date de création.",
   },
+  "/actualites/calendrier-fiscal": {
+    to: "/actualites/calendrier-fiscal",
+    label: "Calendrier fiscal entreprise 2027",
+    desc: "TVA, IS, liasse, DAS2, CFE : les dates mois par mois.",
+  },
   "/actualites/cfe-montpellier": {
     to: "/actualites/cfe-montpellier",
     label: "CFE à Montpellier et Juvignac",
@@ -263,6 +268,7 @@ const CLUSTERS: Record<string, string[]> = {
     "/comparatif/keobiz-vs-erkilic",
   ],
   actualites: [
+    "/actualites/calendrier-fiscal",
     "/actualites/quand-creer-son-entreprise",
     "/actualites/cloture-exercice-comptable",
     "/actualites/changer-expert-comptable",

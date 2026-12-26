@@ -48,15 +48,16 @@ const LASTMOD: Record<string, string> = {
   "/actualites/micro-entreprise-seuils-tva-2026": "2026-11-01",
   "/actualites/cfe-montpellier": "2026-12-01",
   "/actualites/salaire-ou-dividendes-sasu": "2026-11-07",
-  "/actualites/optimisation-fiscale-fin-annee": "2026-12-01",
+  "/actualites/optimisation-fiscale-fin-annee": "2026-12-26",
   "/actualites/tarif-expert-comptable": "2026-12-05",
-  "/actualites/reduire-impots-avant-31-decembre": "2026-11-29",
+  "/actualites/reduire-impots-avant-31-decembre": "2026-12-26",
   "/services/fiscalite-tva": "2026-12-12",
   "/creation-entreprise/juvignac": "2026-10-31",
-  "/actualites": "2026-12-19",
+  "/actualites": "2026-12-26",
   "/actualites/changer-expert-comptable": "2026-12-05",
   "/actualites/cloture-exercice-comptable": "2026-12-12",
   "/actualites/quand-creer-son-entreprise": "2026-12-19",
+  "/actualites/calendrier-fiscal": "2026-12-26",
 };
 
 const entries = [
@@ -152,6 +153,11 @@ const entries = [
   },
   {
     path: "/actualites/quand-creer-son-entreprise",
+    priority: "0.9",
+    changefreq: "monthly" as const,
+  },
+  {
+    path: "/actualites/calendrier-fiscal",
     priority: "0.9",
     changefreq: "monthly" as const,
   },

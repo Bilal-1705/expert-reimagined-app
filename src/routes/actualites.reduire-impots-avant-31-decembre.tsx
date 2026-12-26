@@ -4,6 +4,7 @@ import { ContentPage, articleJsonLd, faqJsonLd } from "@/components/site/Content
 const SITE = "https://erkilic.fr";
 const PATH = "/actualites/reduire-impots-avant-31-decembre";
 const PUBLISHED = "2026-11-29";
+const UPDATED = "2026-12-26";
 const TITLE = "Réduire ses impôts avant le 31 décembre : les leviers";
 const DESCRIPTION =
   "Dons, PER, emploi à domicile, garde d'enfant : ce qu'un particulier peut encore faire avant le 31 décembre pour réduire son impôt 2027, avec exemples chiffrés.";
@@ -27,7 +28,7 @@ const faq = [
   },
   {
     q: "Le projet de loi de finances 2027 change-t-il ces règles ?",
-    a: "Le texte est en discussion au Parlement. Des amendements touchent notamment l'emploi à domicile et les dons, mais rien n'est définitif tant que la loi n'est pas votée et publiée. Les règles présentées ici sont celles qui s'appliquent aux dépenses de 2026. Le cabinet mettra cette page à jour après le vote.",
+    a: "Le budget 2027 a été adopté par le Parlement le 18 décembre 2026 et soumis au Conseil constitutionnel : au 26 décembre, il n'était pas promulgué. Les règles présentées ici sont celles qui s'appliquent aux dépenses de 2026. Le cabinet mettra cette page à jour après la publication de la loi.",
   },
 ];
 
@@ -50,6 +51,7 @@ export const Route = createFileRoute("/actualites/reduire-impots-avant-31-decemb
           description: DESCRIPTION,
           url: `${SITE}${PATH}`,
           datePublished: PUBLISHED,
+          dateModified: UPDATED,
           image: "https://erkilic.fr/og-cabinet.jpg",
         }),
       },
@@ -70,6 +72,7 @@ export const Route = createFileRoute("/actualites/reduire-impots-avant-31-decemb
       h1="Réduire ses impôts avant le 31 décembre :"
       italic="ce qu'un particulier peut encore faire"
       datePublished={PUBLISHED}
+      dateModified={UPDATED}
       intro={
         <>
           <p>
@@ -260,8 +263,9 @@ export const Route = createFileRoute("/actualites/reduire-impots-avant-31-decemb
                 .
               </p>
               <p className="mt-4">
-                Le projet de loi de finances pour 2027 est encore en discussion. Tant qu'il n'est
-                pas voté, il ne modifie pas les règles qui s'appliquent à vos dépenses de 2026.
+                Le budget 2027 a été adopté par le Parlement le 18 décembre 2026 et soumis au
+                Conseil constitutionnel : au 26 décembre, il n'était pas promulgué. Les règles
+                ci-dessus restent celles de vos dépenses de 2026.
               </p>
             </>
           ),
